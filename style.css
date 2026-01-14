@@ -1,0 +1,65 @@
+#header{
+    background-color: black;
+    border-bottom: 5px solid red;
+}
+
+#header .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+#about, #contact{
+    background-color: black;
+    color: white;
+}
+
+#about, #contact h2 {
+  font-size: 30px;
+  font-family: "Audiowide", sans-serif;
+  text-align: center;
+  color: red;
+}
+
+#about p, #contact p {
+  font-size: 20px;
+  font-family: "Arial", sans-serif;
+  padding: 0 10px;
+  color: white;
+  text-align: left;
+}
+#main{
+    background-image: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.6)), url("banner.jpg");
+    background-size: cover;
+    color: white;
+    height: 90vh;
+}
+
+#main h1{
+  font-size: 60px;
+  margin: 200px 0 10px;
+  font-family: "Audiowide", sans-serif;
+}
+
+body{
+    height: 100vh;
+}
+
+.container{
+  width: 80%;
+  margin: auto;
+  overflow: hidden;
+  text-align: center;
+}
+
+
+.nav-bar li{
+    display: inline;
+    padding: 20px;
+    color: white;
+    
+}
+
+.header-text{
+    color: white;
+}
